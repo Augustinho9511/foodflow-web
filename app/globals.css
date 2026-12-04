@@ -1,0 +1,67 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) * .6);
+  --radius-md: calc(var(--radius) * .8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+}
+
+:root {
+  color-scheme: light;
+  --background: #f8f0df;
+  --foreground: #261911;
+  --card: #f8f0df;
+  --card-foreground: #261911;
+  --popover: #f8f0df;
+  --popover-foreground: #261911;
+  --primary: #ff7517;
+  --primary-foreground: #f8f0df;
+  --secondary: #eee0c9;
+  --secondary-foreground: #261911;
+  --muted: #eee0c9;
+  --muted-foreground: #6c5d4e;
+  --accent: #261911;
+  --accent-foreground: #f8f0df;
+  --destructive: #ff7517;
+  --border: color-mix(in srgb, var(--foreground) 20%, var(--background));
+  --input: color-mix(in srgb, var(--foreground) 20%, var(--background));
+  --ring: #ff7517;
+  --radius: 1.25rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background-color: var(--background); background-image: radial-gradient(color-mix(in srgb, var(--foreground) 8%, transparent) 1.25px, transparent 1.25px); background-size: 22px 22px; color: var(--foreground); font-family: Arial, Helvetica, sans-serif; }
+button, input { font: inherit; }
+::selection { background: var(--primary); color: var(--primary-foreground); }
+
+@keyframes slide-in { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: translateX(0); } }
+@keyframes pop { 0% { transform: scale(.85); } 65% { transform: scale(1.08); } 100% { transform: scale(1); } }
+.animate-slide-in { animation: slide-in .22s ease-out; }
+.animate-pop { animation: pop .22s ease-out; }
