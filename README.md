@@ -104,9 +104,12 @@
 
 ---
 
-👨‍💻 Autor
-Desenvolvido por Pedro 🚀
 
 ## License
 
 This project was built for educational and portfolio purposes.
+
+
+👨‍💻 Autor
+
+Desenvolvido por Pedro 🚀
