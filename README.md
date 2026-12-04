@@ -110,6 +110,6 @@
 This project was built for educational and portfolio purposes.
 
 
-👨‍💻 Autor
+## 👨‍💻Author
 
-Desenvolvido por Pedro 🚀
+Developed by **Pedro** 🚀
